@@ -39,7 +39,6 @@ public class Main {
         } else {
             System.out.println(false);
         }*/
-
         /*-------mit bool variable-----*/
         boolean ausgabe = (number > 0 && number < 100);
         System.out.println("mit bool variable" + number); // ausgabe: 55
