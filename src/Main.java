@@ -50,7 +50,7 @@ public class Main {
         /*-------umgekehrt gedacht-----*/
         boolean ergebnis = !(number <= 0 || number >= 100);
         System.out.println("umgekehrt gedacht " + ergebnis);
-
+ 
 
 /*-------Level 2 – Medium-------*/
 
