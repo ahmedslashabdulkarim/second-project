@@ -61,7 +61,7 @@ public class Main {
         System.out.println("ergebnis2 von Level 2 " + ergebnis2);
 
         /*----Preisberechnung mit Bedingung----*/
-        double preis = 100.09;
+        double preis = 101.09;
         boolean rabatt = true;
         if (rabatt) {
             //preis = preis * 0.9;   // 10 % rabatt
